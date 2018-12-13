@@ -249,7 +249,7 @@ $("document").ready(function(){
           <div class="col-sm-4">
               <a class="btn btn-secondary btn-block" href="https://network-automation.github.io/linklight/decks/ansible_network_v2.html">Ansible Networking Deck</a>
           </div>
-          
+
           <div class="col-sm-4">
             <a class="btn btn-secondary btn-block" href="https://network-automation.github.io/linklight/exercises/ansible_tower/">Ansible Tower Exercises</a>
           </div>
@@ -259,7 +259,7 @@ $("document").ready(function(){
           <div class="col-sm-4">
               <a class="btn btn-secondary btn-block" href="https://network-automation.github.io/linklight/exercises/ansible_f5/">Ansible F5 Exercises</a>
           </div>
-    
+
           <div class="col-sm-4">
               <a class="btn btn-secondary btn-block" href="https://network-automation.github.io/linklight/decks/ansible_f5.pdf">Ansible F5 Deck</a>
           </div>
@@ -283,7 +283,7 @@ $("document").ready(function(){
         </div>
         {% endif %}
 <br><br>
-       
+
     </div>
 </section>
 
@@ -353,7 +353,10 @@ To login to the <code>ansible</code> control node use the following for SSH acce
 username:   student{{number}}<br>
 password:   {{admin_password}}<br>
 IP Address: {{ host.public_ip_address }}<br>
-<pre><code>ssh student{{number}}@{{ host.public_ip_address }}</code></pre><br>
+<pre><code>ssh student{{number}}@{{ host.public_ip_address }}</code></pre>
+DNS: student{{number}}.{{ec2_name_prefix}}.{{workshop_dns_zone}}<br>
+<pre><code>ssh student{{number}}@student{{number}}.{{ec2_name_prefix}}.{{workshop_dns_zone}}</code></pre>
+Tower Link: <a href="https://student{{number}}.{{ec2_name_prefix}}.{{workshop_dns_zone}}">https://student{{number}}.{{ec2_name_prefix}}.{{workshop_dns_zone}}</a><br>
 {% endif %}
 {% endfor %}
     </div>

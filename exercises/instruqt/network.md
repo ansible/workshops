@@ -1,5 +1,10 @@
 # Getting Started with Network Automation
 
+> **IMPORTANT TO NOTE**
+>
+> This is the 90 minute version of this workshop. For the longer extended session please [🔬 click here](network-6)
+>
+
 The Ansible Network Automation Workshop is a 90 minute, hands-on workshop covering Ansible Automation with respect to routers and switches. Attendees will learn how to pull facts from devices, build templated network configurations, and apply these concepts at scale with Ansible Automation Platform. You'll put it all together by exploring the job templates, surveys, access controls and more.
 
 > **NOTE** 
